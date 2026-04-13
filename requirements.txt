@@ -1,4 +1,4 @@
 prettytable==0.7.2
 py==1.11.0
-pytest==2.3.5
+pytest==9.0.3
 wsgiref==0.1.2
